@@ -1,0 +1,25 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# 데이터 생성
+data = {
+    "Week": [1, 2, 3, 4,5,6],
+    "Dist(km)": [23, 32, 26, 19, 21, 30]
+}
+
+# pandas DataFrame 생성
+df = pd.DataFrame(data)
+
+# 데이터 확인
+print(df)
+
+# 그래프
+plt.plot(df["Week"], df["Dist(km)"], marker='o')
+plt.title("Weekly Running Dist")
+plt.xlabel("Week")
+plt.ylabel("Dist(km)")
+
+# 이미지 저장
+plt.savefig("running_graph.png")
+
+plt.show()
